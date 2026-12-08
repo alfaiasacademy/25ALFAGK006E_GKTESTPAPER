@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALFA IAS ACADEMY - TEST PAPER FOR DAY 6</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f9;
+      color: #1a202c;
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 28px auto;
+      background: #ffffff;
+      padding: 36px 44px;
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      border-top: 6px solid #1e3a8a;
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    header h1 {
+      margin: 0 0 8px 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+      color: #1e3a8a;
+      text-transform: uppercase;
+    }
+
+    header h2 {
+      margin: 0 0 8px 0;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #2d3748;
+    }
+
+    header h3 {
+      margin: 0 0 12px 0;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #4a5568;
+    }
+
+    .duration {
+      display: inline-block;
+      background-color: #edf2f7;
+      color: #1a202c;
+      font-weight: 700;
+      padding: 6px 18px;
+      border-radius: 20px;
+      font-size: 0.95rem;
+      border: 1px solid #cbd5e0;
+    }
+
+    .question-block {
+      padding: 18px 0;
+      border-bottom: 1px solid #edf2f7;
+      page-break-inside: avoid;
+    }
+
+    .question-block:last-child {
+      border-bottom: none;
+    }
+
+    .q-text {
+      font-weight: 600;
+      margin-bottom: 10px;
+      white-space: pre-line;
+    }
+
+    .options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 8px 20px;
+      padding-left: 14px;
+    }
+
+    .option {
+      padding: 4px 0;
+      color: #2d3748;
+    }
+
+    @media print {
+      html, body {
+        display: none !important;
+        visibility: hidden !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        margin: 12px;
+        padding: 20px 18px;
+      }
+      header h1 {
+        font-size: 1.5rem;
+      }
+      .options {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" oncopy="return false;" oncut="return false;" onpaste="return false;" onselectstart="return false;" ondragstart="return false;">
+  <div class="container">
+    <header>
+      <h1>ALFA IAS ACADEMY</h1>
+      <h2>TEST PAPER FOR DAY 6</h2>
+      <h3>General Knowledge [TEST CODE 25ALFAGK006E]</h3>
+      <div class="duration">Duration : 2 Hours</div>
+    </header>
+
+    <main id="questions-container"></main>
+  </div>
+
+  <script>
+    const questions = [
+      {
+        q: "1. The state with more number of lagoons",
+        opts: ["(A) Tamil Nadu", "(B) Gujarath", "(C) Kerala", "(D) West Bengal"]
+      },
+      {
+        q: "2. Match List I with List II\nList I\n(a) Himalayan River\n(b) Deccan River\n(c) Coastal River\n(d) Inland River\nList II\n1. Luni\n2. Brahmaputra\n3. Krishna\n4. Palar\nCodes:\n      a b c d",
+        opts: ["(A) 4 3 2 1", "(B) 1 3 4 2", "(C) 2 1 3 4", "(D) 2 3 4 1"]
+      },
+      {
+        q: "3. The equivalence conductance of certain solution of acetic acid is 39.07 Ohm⁻¹ cm² equ⁻¹. If Λ° of acetic acid is 390.7 Ohm⁻¹ cm² equ⁻¹, then the degree of dissociation of acetic acid is",
+        opts: ["(A) 0.1", "(B) 0.2", "(C) 0.5", "(D) 0.75"]
+      },
+      {
+        q: "4. With reference to Urea, consider the following statements:\nI. It is used as fertilizer.\nII. It does not change the pH of the soil.\nIII. It can be used to all types of crops and soils.\nWhich of the above statement(s) is/are correct ?",
+        opts: ["(A) II only", "(B) I only", "(C) I and II", "(D) All the above"]
+      },
+      {
+        q: "5. What is the name for “war-god” which signifies “destroyer of cities” ?",
+        opts: ["(A) Purandhar", "(B) Purushothaman", "(C) Purushapur", "(D) Purohita"]
+      },
+      {
+        q: "6. Ratnavali was written by",
+        opts: ["(A) Basha", "(B) Sura", "(C) Nagarjuna", "(D) Vimala"]
+      },
+      {
+        q: "7. Match List I with List II\nList I\n(a) Dutch\n(b) English\n(c) Portuguese\n(d) French\nList II\n1. Goa\n2. Nagapatnam\n3. Hoogly\n4. Pondichery\nCodes:\n      a b c d",
+        opts: ["(A) 3 4 1 2", "(B) 1 3 2 4", "(C) 2 3 1 4", "(D) 2 1 4 3"]
+      },
+      {
+        q: "8. Mohammad Bin Tuglaq shifted his capital from Delhi to Daulatabad for the following reasons .\nI. It is equidistant from Delhi and easy to administer\nII. Safe from Mongol invasions\nIII. It has a strategic value.\nIV. He wanted to expand his empire to the South.\nWhich of the above statement(s) is/are correct ?",
+        opts: ["(A) I, III and IV are correct", "(B) I, II and IV are correct", "(C) I, II, III and IV are correct", "(D) I, II and III are correct"]
+      },
+      {
+        q: "9. Match the following Vijayanagar dynasties with their founders.\n(a) Sangama dynasty\n(b) Saluva dynasty\n(c) Tuluva dynasty\n(d) Aravidu dynasty\nList II\n1. Narasimha\n2. Harihara\n3. Thirumala\n4. Vir-Narasimha\nCodes:\n      a b c d",
+        opts: ["(A) 2 4 3 1", "(B) 2 1 3 4", "(C) 2 1 4 3", "(D) 4 3 2 1"]
+      },
+      {
+        q: "10. What was the demand of the Justice Party ?",
+        opts: ["(A) Dravidanad", "(B) Bharatanad", "(C) Freedom of Nation", "(D) Liberation of Dravidians"]
+      },
+      {
+        q: "11. Who among the following E.V. Ramaswamy Naicker met to press for a separate Dravidanad ?",
+        opts: ["(A) Sir Stafford Crips", "(B) Lord Wellington", "(C) Lord Linlithgow", "(D) Lord Mountbatten"]
+      },
+      {
+        q: "12. Consider the following statements :\nAssertion (A) : In 1944, E.V.Ramaswamy Formed the Dravida Kazhagam and demanded a separate state called Dravida Nadu.\nReason (R) : In his view, it was against the preponderance of the Northern Aryans and for the enhancement of the prestige of the Dravidians.\nNow select your answer by using codes given below :",
+        opts: [
+          "(A) Both (A) and (R) are true and (R) is correct explanation of (A).",
+          "(B) Both (A) and (R) are true and (R) is not the correct explanation of (A).",
+          "(C) (A) is true and (R) is false.",
+          "(D) (A) is false and (R) is true."
+        ]
+      },
+      {
+        q: "13. Consider the following statements :\nAssertion (A) : The Vernacular Press Act of 1978 directed against Indian Native Newspapers was secretly conceived and passed at a single sitting of Imperial Legislative Council.\nReason (R) : The Amrita Bazaar Patrika which came out both in Bengali and English was converted into an English paper overnight.\nNow select your answer by using codes given below :",
+        opts: [
+          "(A) Both (A) and (R) are true and (R) is the reaction to (A).",
+          "(B) Both (A) and (R) are true and (R) is not related to (A).",
+          "(C) (A) is true and (R) is false.",
+          "(D) (A) is false and (R) is true."
+        ]
+      },
+      {
+        q: "14. Consider the following statements:\nI. In 1887, the third session of the Indian National Congress was held at Thousand Lights, Chennai.\nII. In 1903, the 19th Session of the Indian National Congress was held at Madras.\nIII. In 1908, Nellai Patriatic Society was formed by V.O. Chidambaram Pillai.\nIV. The leader of the Simon Commission Boycott movement in Madras was K.Kamarajar.\nWhich of the above statement(s) is/are correct ?",
+        opts: ["(A) I, II, III are true", "(B) I and II are true", "(C) I, II and IV are true", "(D) III and IV are true"]
+      },
+      {
+        q: "15. Which social reformer proclaimed ”India for Indians” ?",
+        opts: ["(A) Rajaram Mohan Roy", "(B) Dayanand Saraswathy", "(C) Swamin Vivekananda", "(D) Ishwar Chandra Vidyasagar"]
+      },
+      {
+        q: "16. Consider the following statements :\nAssertion (A) : Lucknow Congress in 1916 entered into Congress-League Pact.\nReason (R) : Though, Congress-League Pact was an achievement, it was short lived.\nSelect your answer by using codes given below :",
+        opts: [
+          "(A) Both (A) and (R) are individually wrong.",
+          "(B) Both (A) and (R) are individually true but (R) is not related to (A).",
+          "(C) (A) is true and (R) is false.",
+          "(D) (A) is false and (R) is true."
+        ]
+      },
+      {
+        q: "17. Which of the following pairs correctly matched ?\nI. Purushotamdas Tandom – Congress President in 1950.\nII. Avadi Session of the Congress – 1963.\nIII. Kamaraj Plan – 1955\nIV. Kamaraj – Congress President in 1964",
+        opts: ["(A) I and IV", "(B) I and II", "(C) II and IV", "(D) II and III"]
+      },
+      {
+        q: "18. Identify the correct order of events from the following :",
+        opts: [
+          "(A) Resignation of Congress Ministries, August Offer, Cripps Mission, Individual Civil Disobedience",
+          "(B) August Offer, Resignation of Congress Ministries, Individual Civil Disobedience, Cripps Mission",
+          "(C) Resignation of Congress Ministries, August Offer, Individual Civil Disobedience, Cripps Mission.",
+          "(D) Resignation of Congress Ministries, Individual Civil Disobedience , Cripps Mission, August Offer,"
+        ]
+      },
+      {
+        q: "19. Match the following :\nEstablishment of Lokayukta in States.\n       (State)\n(a) Orissa\n(b) Rajasthan\n(c) Bihar\n(d) Karnataka\nList II\n1. 1985\n2. 1970\n3. 1973\n4. 1974\nCodes:\n      a b c d",
+        opts: ["(A) 1 4 3 2", "(B) 4 1 2 3", "(C) 2 3 4 1", "(D) 3 2 1 4"]
+      },
+      {
+        q: "20. Which of the following statements about Merit system in India are correct ?\nI. The Charter Act 1853 abolished the system of patronage and introduced the system of open competition as a method of recruitment.\nII. A Civil Service Commission was set up in 1854 to conduct the entrance examination.\nIII. The age limit was 19 to 25 years\nIV. The first competitive examination was held in 1855 at London on the basis of report of Macaulay Committee.",
+        opts: ["(A) Only I, II, III", "(B) Only I, II, IV", "(C) Only I, III, IV", "(D) All I, II III, IV"]
+      },
+      {
+        q: "21. After the growth of the Vedic religion the most important development in the history of the so-called Hinduism was the development of",
+        opts: ["(A) Shaivism", "(B) Saktism", "(C) Bhagavatism", "(D) Tantricism"]
+      },
+      {
+        q: "22. Bhagavatiam refers to worship of",
+        opts: ["(A) Vasudeva Krishna", "(B) Brahma", "(C) Brahma-Vishnu-Shiva", "(D) Durga as Shakti"]
+      },
+      {
+        q: "23. Vaishnavism, a later development of Bhagavatism, advocates the worship of",
+        opts: ["(A) Vishnu", "(B) Ram and Krishna", "(C) Vishnu and his incarnations", "(D) Vishnu and Lakshmi"]
+      },
+      {
+        q: "24. The Hindu social sacraments such as marriage etc. are performed on the basis of the rituals described in the",
+        opts: ["(A) Rigveda", "(B) Yajurveda", "(C) Grihyasutras", "(D) Upanishad"]
+      },
+      {
+        q: "25. The founder of Jainism was",
+        opts: ["(A) Rishbha", "(B) Neminath", "(C) Parsvanatha", "(D) Vardhaman Mahavira"]
+      },
+      {
+        q: "26. Which of the following pairs are correctly matched ?\nI. Khond tribes -- Odisha\nII. Rampa tribes -- Andhra Pradesh\nIII. Bhil tribes -- Gujarath\nIV. Naga Tribes -- Asom",
+        opts: ["(A) I & II", "(B) I, II & III", "(C) I, II & IV", "(D) All are correct"]
+      },
+      {
+        q: "27. The 'Three Jewels' (Triratnas) of Jainism are",
+        opts: [
+          "(A) right faith or intentions, right knowledge and right conduct",
+          "(B) right action, right livelihood and right effort",
+          "(C) right thoughts, non-violence and non-attachment",
+          "(D) right speech, right thinking and right behaviour"
+        ]
+      },
+      {
+        q: "28. Of the five vows (Panch Anuvratas) of Jainism, four existed before Mahavira. The one which he added was",
+        opts: ["(A) not to kill (non-injury)", "(B) not to steal", "(C) non-attachment to worldly things", "(D) celibacy"]
+      },
+      {
+        q: "29. In Jainism the aim of life is to attain Nirvana or Moksha for which one has to",
+        opts: [
+          "(A) follow three jewels and five vows",
+          "(B) practice, non-violence and non-injury to all living beings",
+          "(C) renounce the world and attain right knowledge",
+          "(D) believe in the Jains and absolute non-violence"
+        ]
+      },
+      {
+        q: "30. Jainism was divided into two sects - Swetambaras (White-clad) and Digambaras (Sky-clad or naked) - During the reign of the",
+        opts: ["(A) Nandas", "(B) Mauryas", "(C) Kusanas", "(D) Shungas"]
+      },
+      {
+        q: "31. The name Buddha means",
+        opts: ["(A) enlightened", "(B) learned", "(C) divine", "(D) sacred"]
+      },
+      {
+        q: "32. Harsha, belonged to Chalukya dynasty of",
+        opts: ["(A) Anhilwad (Gujarat)", "(B) Badami or Vatapi", "(C) Vengi", "(D) Kalyani"]
+      },
+      {
+        q: "33. Most of the rock-cut caves, chaityas , monasteries, temples, etc. at Ajanta and Ellora were built during the period of",
+        opts: ["(A) Chalukyas of Badami", "(B) Rastrakutas of Manyakheda", "(C) Both (a) and (b) above", "(D) Imperial Guptas"]
+      },
+      {
+        q: "34. The capital of the Pallavas was",
+        opts: ["(A) Madurai", "(B) Mahabalipuram", "(C) Kanchi or Conjeevaram", "(D) Thanjavur"]
+      },
+      {
+        q: "35. The foundation of the Dravidian style of architecture in South India was laid by",
+        opts: ["(A) Pandyas", "(B) Pallavas", "(C) Cholas", "(D) Chalukyas of Kalyani"]
+      },
+      {
+        q: "36. The Pallava king responsible for carving the Rathas of Mahabalipuram was",
+        opts: ["(A) Simhavarma", "(B) Mahendravarman-I", "(C) Nandivaraman-II", "(D) Narsimhavarman"]
+      },
+      {
+        q: "37. The Cholas were the only known rulers in the history of India to have undertaken successful overseas naval expeditions. Who of the following Chola rulers successfully invaded Laccadives, Maldives, Sri Lanka and Sumatra?",
+        opts: ["(A) Parantaka-I", "(B) Rajaraja-I", "(C) Rajendra-I", "(D) Both (b) and (c) above"]
+      },
+      {
+        q: "38. The Chola king, who after successfully raiding Bengal took the title of Gangaikonda and also founded a new capital (Gangaikonda Cholapuram) was",
+        opts: ["(A) Rajaraja-I", "(B) Rajendra-I", "(C) Rajadhiraj-I", "(D) Rajendra-II"]
+      },
+      {
+        q: "39. The chief feature(s) of the Chola architecture was/were",
+        opts: [
+          "(A) replacement of bricks by stone structure",
+          "(B) massive vimanas or towers",
+          "(C) temples became vast complexes",
+          "(D) spacious courtyards"
+        ]
+      },
+      {
+        q: "40. The masterpiece of Chola sculpture is the famous Nataraja or the Dancing Shiva image at",
+        opts: ["(A) Thanjavur", "(B) Chidambaram", "(C) Kalahasti", "(D) Sri Sailam"]
+      },
+      {
+        q: "41. If a pipe can fill a tank in 3 hours and another pipe can fill the same tank in 4 hours, how long will it take for both pipes to fill the tank together?",
+        opts: ["(A) 1.5 hours", "(B) 2 hours", "(C) 2.4 hours", "(D) 3.5 hours"]
+      },
+      {
+        q: "42. A cistern is filled by three pipes A, B, and C in 5, 10, and 15 hours respectively. If all three pipes are opened together, how long will it take to fill the cistern?",
+        opts: ["(A) 2 hours", "(B) 3 hours", "(C) 4 hours", "(D) 5 hours"]
+      },
+      {
+        q: "43. If C can complete a work in 8 days and D can do it in 12 days, how long will they take to finish the work together?",
+        opts: ["(A) 4.8 days", "(B) 5.2 days", "(C) 6 days", "(D) 7 days"]
+      },
+      {
+        q: "44. A and B can do a work in 15 days together. If A alone can complete the work in 25 days, how long will B take to complete the work alone?",
+        opts: ["(A) 30 days", "(B) 40 days", "(C) 45 days", "(D) 50 days"]
+      },
+      {
+        q: "45. The cost of 16 packets of salt, each wighing 900 grams is Rs.28. what will be the cost of 27 packets, if each packet weighs 1 kg ?",
+        opts: ["(A) Rs.52.50", "(B) Rs.56", "(C) Rs.58.50", "(D) Rs.64.75"]
+      },
+      {
+        q: "46. A and B can do a pieace of work in 5 days. B and C can do it in 7 days. A and C can do it in 4 days. Who among them will take the least time if put to do it alone ?",
+        opts: ["(A) A", "(B) B", "(C) C", "(D) Data inadequate"]
+      },
+      {
+        q: "47. Two pipes A and B can fill a tank in 20 and 30 minutes respectively. If both the pipes are opened together, then how long will it take to fill the tank ?",
+        opts: ["(A) 12 minutes", "(B) 15 minutes", "(C) 25 minutes", "(D) 50 minutes"]
+      },
+      {
+        q: "48. A certain distance is covered by a cyclist at a certain speed. If a jogger covers half the distance in double the time, the ratio of the speed of the jogger to that of the cyclist is :",
+        opts: ["(A) 1 : 2", "(B) 2 : 1", "(C) 1 : 4", "(D) 4 : 1"]
+      },
+      {
+        q: "49. Excluding stoppages, the speed of a bus is 54 kmph and including stoppages, it is 45 kmph. For how many minutes does the bus stop per hour ?",
+        opts: ["(A) 9", "(B) 10", "(C) 12", "(D) 20"]
+      },
+      {
+        q: "50. A train moves with the speed of 108 kmph. Its speed in meters per second is :",
+        opts: ["(A) 10.8", "(B) 18", "(C) 30", "(D) 38.8"]
+      },
+      {
+        q: "51. Which of the following is the longest written constitution in the world?",
+        opts: ["(A) US Constitution", "(B) Indian Constitution", "(C) German Constitution", "(D) Canadian Constitution"]
+      },
+      {
+        q: "52. The Constituent Assembly of India was formed in which year?",
+        opts: ["(A) 1946", "(B) 1947", "(C) 1950", "(D) 1952"]
+      },
+      {
+        q: "53. Who is known as the 'Father of the Indian Constitution?",
+        opts: ["(A) B.R. Ambedkar", "(B) Mahatma Gandhi", "(C) Jawaharlal Nehru", "(D) Sardar Vallabhbhai Patel"]
+      },
+      {
+        q: "54. The Indian Constitution came into effect on:",
+        opts: ["(A) January 26, 1949", "(B) January 26, 1950", "(C) August 15, 1947", "(D) March 15, 1952"]
+      },
+      {
+        q: "55. Which part of the Indian Constitution deals with the Fundamental Rights?",
+        opts: ["(A) Part II", "(B) Part III", "(C) Part IV", "(D) Part V"]
+      },
+      {
+        q: "56. The Directive Principles of State Policy are enshrined in which part of the Constitution?",
+        opts: ["(A) Part III", "(B) Part IV", "(C) Part V", "(D) Part VI"]
+      },
+      {
+        q: "57. The concept of a 'Constitution' is derived from which of the following?",
+        opts: ["(A) British Constitution", "(B) American Constitution", "(C) French Constitution", "(D) Irish Constitution"]
+      },
+      {
+        q: "58. Which article of the Indian Constitution provides for the establishment of a uniform civil code?",
+        opts: ["(A) Article 44", "(B) Article 45", "(C) Article 46", "(D) Article 48"]
+      },
+      {
+        q: "59. The power to amend the Constitution is vested in:",
+        opts: ["(A) The Parliament", "(B) The President", "(C) The Supreme Court", "(D) The Constituent Assembly"]
+      },
+      {
+        q: "60. Which amendment to the Constitution of India provided for the reservation of seats for Scheduled Castes and Scheduled Tribes in legislatures?",
+        opts: ["(A) 25th Amendment", "(B) 73rd Amendment", "(C) 74th Amendment", "(D) 61st Amendment"]
+      },
+      {
+        q: "61. When were Goa, Diu and Daman annexed into the Indian Union ?",
+        opts: ["(A) 1947 A.D.", "(B) 1961 A.D.", "(C) 1951 A.D.", "(D) 1954 A.D."]
+      },
+      {
+        q: "62. The Maldives are the islands of this ocean—",
+        opts: ["(A) Atlantic Ocean", "(B) Indian Ocean", "(C) Pacific Ocean", "(D) Arctic Ocean"]
+      },
+      {
+        q: "63. Shiva is worshipped as Nataraja in a famous temple in Tamil Nadu, where ?",
+        opts: ["(A) Tanjore", "(B) Madurai", "(C) Rameshwaram", "(D) Chidambaram"]
+      },
+      {
+        q: "64. Australia is particularly known for—",
+        opts: [
+          "(A) Wheat Mills and Wheat Cultivation",
+          "(B) Sheep rearing and Mining",
+          "(C) Lumbering and Paper Mills",
+          "(D) Jute Mills and Jute Cultivation"
+        ]
+      },
+      {
+        q: "65. Lime is sometimes applied to soil in order to—",
+        opts: [
+          "(A) Increase the acidity of the soil",
+          "(B) Decrease the alkalinity of the soil",
+          "(C) Decrease the acidity of the soil",
+          "(D) Increase the alkalinity of the soil"
+        ]
+      },
+      {
+        q: "66. Which of the following depletes the ozone layer ?",
+        opts: ["(A) CFC’s", "(B) Carbon dioxide", "(C) Carbon monoxide", "(D) Nitrogen dioxide"]
+      },
+      {
+        q: "67. The turgid condition of a cell is due to—",
+        opts: ["(A) Loss of water", "(B) Entry of water", "(C) Loss of solutes", "(D) Entry of solutes"]
+      },
+      {
+        q: "68. When did India become a Republic ?",
+        opts: ["(A) August 15, 1947", "(B) November 26, 1949", "(C) January 26, 1950", "(D) December 10, 1946"]
+      },
+      {
+        q: "69. Who was the first Indian Scholar who treated Mathematics as a distinct subject ?",
+        opts: ["(A) Brahma Gupta", "(B) Aryabhatta", "(C) Varahamihira", "(D) Ramanujam"]
+      },
+      {
+        q: "70. The human ear is sensitive to sound intensity ranging from—",
+        opts: ["(A) 200 to 300 db", "(B) 300 to 400 db", "(C) 500 to 600 db", "(D) 0 to 180 db"]
+      },
+      {
+        q: "71. Consider the following statements :\n(a) Dr. V.A.Smith had called India an Ethnological Museum for there is a great variety of racial types.\n(b) India is well known as a land of great varieties. Because there is a great variety of racial typies.\nOf theses :",
+        opts: [
+          "(A) (a) is correct, (b) is wrong.",
+          "(B) (b) is correct, (a) is wrong.",
+          "(C) (a) and (b) are correct.",
+          "(D) Both (a) and (b) wrong."
+        ]
+      },
+      {
+        q: "72. The National Food Security Act was gazette in ____",
+        opts: ["(A) September 2013", "(B) August 2013", "(C) September 2012", "(D) August 2012"]
+      },
+      {
+        q: "73. Net National Income (NNI) does not include_",
+        opts: [
+          "(A) Indirect business taxes",
+          "(B) Corporate income taxes",
+          "(C) Depreciation charges",
+          "(D) The rental value of house-owners"
+        ]
+      },
+      {
+        q: "74. A sum was put at simple interest at a certain rate for 2 years. Had it been put at 3% higher rate, it would have fetched Rs.300 more. Find the sum ?",
+        opts: ["(A) Rs.5,000", "(B) Rs.4,000", "(C) Rs.10,000", "(D) Rs.1,000"]
+      },
+      {
+        q: "75. Match List-I with List-II and select the correct answer, using the code given below the lists—\nList-I (Year)\n(a) 1627 A.D.\n(b) 1659 A.D.\n(c) 1666 A.D.\n(d) 1674 A.D.\nList-II (Events)\n1. Shivaji crowned himself at Raigarh and assumed title of Maharaja Chhatrapati.\n2. Escape of Shivaji from Agra.\n3. Birth of Shivaji.\n4. Afzal Khan was killed by Shivaji.\nCodes :\n—  (a) (b) (c) (d)",
+        opts: ["(A) 2    3   4   1", "(B) 3    4   2   1", "(C) 3    2   1   4", "(D) 1    3   4   2"]
+      },
+      {
+        q: "76. Which one of the following planets has largest number of natural satellites or moons?",
+        opts: ["(A) Jupiter", "(B) Mars", "(C) Saturn", "(D) Venus"]
+      },
+      {
+        q: "77. Which planet looks reddish in the night sky?",
+        opts: ["(A) Mercury", "(B) Mars", "(C) Jupiter", "(D) Saturn"]
+      },
+      {
+        q: "78. Statement I Insolation is greatest, when the Sun is directly overhead and the Sun's rays are vertical.\nStatement II When the Sun is lower in the sky, the same amount of solar energy spreads over a greater area of ground surface, so insolation is lower.\nCodes",
+        opts: [
+          "(A) Both the statements are true and Statement II is the correct explanation of Statement I",
+          "(B) Both the statements are true, but Statement II is not the correct explanation of Statement I",
+          "(C) Statement I is true, but Statement II is false",
+          "(D) Statement I is false, but Statement II is true"
+        ]
+      },
+      {
+        q: "79. Consider the following statements about solar system\n1. Neptune is the first planet found by mathematical prediction.\n2. Mars has longest revolution period in our solar system.\n3. Mercury is the only planet in our solar system that rotates East to West.\n4. Jupiter has fastest rotation period in our solar system.\n\nWhich of the statements given above are correct?",
+        opts: ["(A) 1 and 2", "(B) 1, 2 and 3", "(C) 2 and 3", "(D) 1, 3 and 4"]
+      },
+      {
+        q: "80. Super Nova is",
+        opts: ["(A) an asteroid", "(B) a black hole", "(C) a comet", "(D) a dying star"]
+      },
+      {
+        q: "81. The world famous 'Valley of flowers' is situated at—",
+        opts: ["(A) Nainital", "(B) Chamoli", "(C) Uttar Kashi", "(D) Pauri"]
+      },
+      {
+        q: "82. Evergeen trees remain green through the year on account of—",
+        opts: [
+          "(A) Cold climate",
+          "(B) Absence of leaf fall",
+          "(C) Leaves falling in small number interval",
+          "(D) Supply of moisture throughout year"
+        ]
+      },
+      {
+        q: "83. The damaged ozone layer is situated in—",
+        opts: ["(A) Ionosphere", "(B) Mesosphere", "(C) Stratosphere", "(D) Troposphere"]
+      },
+      {
+        q: "84. Which one of the following is ordinarily not an air pollutant ?",
+        opts: ["(A) CO2", "(B) CO", "(C) SO2", "(D) Hydrocarbon"]
+      },
+      {
+        q: "85. Age of fishes was known as—",
+        opts: ["(A) Devonian", "(B) Ordovician", "(C) Crustaceous", "(D) Silurian"]
+      },
+      {
+        q: "86. A solar eclipse occurs when the—",
+        opts: [
+          "(A) Sun comes between the earth and the moon",
+          "(B) Moon comes between the sun and the earth",
+          "(C) Earth comes between the sun and the moon",
+          "(D) Sun comes between the earth and the star"
+        ]
+      },
+      {
+        q: "87. The river Palar is mostly dry during which season?",
+        opts: ["(A) Monsoon", "(B) Winter", "(C) Summer", "(D) Autumn"]
+      },
+      {
+        q: "88. Which river system is crucial for the agricultural economy of Tamil Nadu?",
+        opts: ["(A) Ganges", "(B) Yamuna", "(C) Kaveri", "(D) Brahmaputra"]
+      },
+      {
+        q: "89. The Nilgiri Biosphere Reserve includes which of the following?",
+        opts: ["(A) Mudumalai", "(B) Silent Valley", "(C) Anamalai", "(D) All of the above"]
+      },
+      {
+        q: "90. Which of the following is a significant threat to the habitats in Tamil Nadu's wildlife sanctuaries?",
+        opts: ["(A) Urbanization", "(B) Climate change", "(C) Poaching", "(D) All of the above"]
+      },
+      {
+        q: "91. Where was the “Ayush Medical Value Travel Summit 2024” conducted ?",
+        opts: ["(A) Mumbai", "(B) Chennai", "(C) New Delhi", "(D) Hyderabad"]
+      },
+      {
+        q: "92. Volatiles Investigating Polar Exploration Rover (VIPER) mission, is associated with which space organization?",
+        opts: ["(A) ISRO", "(B) CNSA", "(C) NASA", "(D) ESA"]
+      },
+      {
+        q: "93. The ‘Vuhledar’ is a place in Ukraine was captured by Russia in 2024. It is a ___",
+        opts: ["(A) Historical city", "(B) Coal mining town", "(C) Military base", "(D) Gun factory"]
+      },
+      {
+        q: "94. Which state government launched “Nijut Moina Scheme” for girls education in 2024 ?",
+        opts: ["(A) Assam", "(B) Manipur", "(C) Nagaland", "(D) Mizoram"]
+      },
+      {
+        q: "95. Dipa Karmakar, who recently announced her retirement, was associated with which sports?",
+        opts: ["(A) Gymnastic", "(B) Badminton", "(C) Hockey", "(D) Tennis"]
+      },
+      {
+        q: "96. Pashtun ethnic group is mainly found in which countries?",
+        opts: ["(A) Turkey and Iran", "(B) Afghanistan and Pakistan", "(C) Iraq and UAE", "(D) Syria and Saudi Arabia"]
+      },
+      {
+        q: "97. Sea Robins, a unique fish species known for their “walking” abilities, are primarily found in which type of habitat?",
+        opts: ["(A) Fresh water rivers", "(B) Underground caves", "(C) Saline lakes", "(D) Tropical and subtropical oceans"]
+      },
+      {
+        q: "98. ‘Mount Erebus’, which was in news recently as it emits gold dust daily is located in which continent ?",
+        opts: ["(A) Australia", "(B) Europe", "(C) Antarctica", "(D) Africa"]
+      },
+      {
+        q: "99. Which Karnataka institution related to Yakshagana was accredited by the UNESCO Convention on Intangible Cultural Heritage in 2024 ?",
+        opts: [
+          "(A) Keremane Idagunji Mahaganapati Yakshagana Mandali",
+          "(B) Srimaya Yakshagana Kalakendra",
+          "(C) Yakshagana Gurukula",
+          "(D) Yakshagana Research Centre"
+        ]
+      },
+      {
+        q: "100. What is the target production of crude palm oil under National Mission on Edible Oils – Oil Palm (NMEO-OP) by 2025-26?",
+        opts: ["(A) 5 lakh tonnes", "(B) 11.20 lakh tonnes", "(C) 2.50 lakh tonnes", "(D) 16.50 lakh tonnes"]
+      }
+    ];
+
+    const container = document.getElementById("questions-container");
+
+    questions.forEach((item) => {
+      const block = document.createElement("div");
+      block.className = "question-block";
+
+      const qEl = document.createElement("div");
+      qEl.className = "q-text";
+      qEl.textContent = item.q;
+      block.appendChild(qEl);
+
+      const optsEl = document.createElement("div");
+      optsEl.className = "options";
+      item.opts.forEach((optText) => {
+        const opt = document.createElement("div");
+        opt.className = "option";
+        opt.textContent = optText;
+        optsEl.appendChild(opt);
+      });
+
+      block.appendChild(optsEl);
+      container.appendChild(block);
+    });
+
+    // Block common copy, cut, save, view-source, developer tools, and print shortcuts
+    document.addEventListener("keydown", function (e) {
+      if (
+        (e.ctrlKey || e.metaKey) &&
+        ["c", "x", "u", "s", "p", "a"].includes(e.key.toLowerCase())
+      ) {
+        e.preventDefault();
+        return false;
+      }
+      if (
+        e.key === "F12" ||
+        ((e.ctrlKey || e.metaKey) && e.shiftKey && ["i", "j", "c"].includes(e.key.toLowerCase()))
+      ) {
+        e.preventDefault();
+        return false;
+      }
+    });
+
+    // Override window.print
+    window.print = function () {
+      return false;
+    };
+  </script>
+</body>
+</html>
